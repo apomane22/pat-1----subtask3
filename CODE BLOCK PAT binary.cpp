@@ -6,7 +6,7 @@ int main()
 {
 cout << "conversion menu:" << endl;// thatubj
 cout << "1. decimal to binary" << endl;//jdsfj
-cout << "2. binary to decimal" <<endl;
+1 cout << "2. binary to decimal" <<endl;//hdsf
 cout << "enter your choice (1 or 2): ";
 cin >> choice;
 
